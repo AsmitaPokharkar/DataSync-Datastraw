@@ -411,26 +411,7 @@ I would then improve backup resource recommendations, fair weekly-off distributi
 Reliability and correct coverage would take priority over additional interface features.
 
 ---
-
-## 11. Testing and Verification
-
-Before using the application for operational decisions, the following scenarios should be tested:
-
-- Generate a roster for a complete month.
-- Verify 365-day and holiday-based operating calendars.
-- Confirm minimum staffing for each required process.
-- Verify that employees are not scheduled during approved leave.
-- Test overlapping assignments.
-- Make an employee unavailable after roster generation.
-- Check the impact on single-resource and multi-resource brands.
-- Validate manual changes and unresolved conflicts.
-- Verify data persistence after refreshing the application.
-
-A successful production build confirms that the application compiles; it does not by itself prove that every scheduling scenario passes.
-
----
-
-## 12. Future Improvements
+## 11. Future Improvements
 
 Potential enhancements include:
 
@@ -446,7 +427,7 @@ Potential enhancements include:
 
 ---
 
-## 13. Project Objective
+## 12. Project Objective
 
 DataSync is designed around a central operational principle:
 
