@@ -3,6 +3,7 @@
 A browser-based workforce scheduling and roster management application built for the DataStraw Tech Internship Assessment.
 
 **Live Application:** (https://data-sync-datastraw.vercel.app/login)
+
 **GitHub Repository:** https://github.com/AsmitaPokharkar/DataSync-Datastraw
 
 ---
